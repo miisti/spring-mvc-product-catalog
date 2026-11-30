@@ -14,15 +14,9 @@
 				value="jdbc:mysql://localhost:3306/machintest?createDatabaseIfNotExist=true" />
 			<property name="javax.persistence.jdbc.user" value="root" />
 			<property name="javax.persistence.jdbc.password"
-				value="Amir@1999" />
+				value="YOUR_DB_PASSWORD" />
 			<property name="hibernate.hbm2ddl.auto" value="update" />
 			<property name="hibernate.show_sql" value="true" />
-			
 		</properties>
-
 	</persistence-unit>
-
-
-
-
 </persistence>
